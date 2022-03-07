@@ -1,7 +1,7 @@
 # App 1 - Distance Converter
 
 ## Class Diagram 
-
+![](https://github.com/EthanDR25/BNU-CO453/blob/ff1fe17b75bb2b47cbacd4479275e42cd9ae6df5/ConsoleAppProject/App01/App%201%20Class%20Diagram.jpg)
 ## Screen Shots
 
 ## Testing
